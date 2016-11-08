@@ -1,0 +1,1 @@
+![](https://github.com/ysi0000/GESPRO_Teoria/blob/master/Mapa%20Conceptual%20Gestion%20de%20Proyects%20Agil.jpg)
