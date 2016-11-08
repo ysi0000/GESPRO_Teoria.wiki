@@ -16,3 +16,4 @@ b)Scrum
 c)ASD  
 **d)WaterFall**(El waterfall es uno de los métodos del desarrollo software a traves de métodos clásicos)
 
+![](https://github.com/ysi0000/GESPRO_Teoria/blob/master/Mapa%20Conceptual%20Gestion%20de%20Proyects%20Agil.jpg)
