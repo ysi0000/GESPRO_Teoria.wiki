@@ -2,14 +2,14 @@
 a) Iterativo e incremental
 b) Cascada
 c) Tradicional o clásico
-d) Ninguna de las anteriores
+d) Ninguna de las anteriores      
 Respuesta: b) Cascada
 
 # 2. ¿Cuál es la principal diferencia entre el SCRUM y el modelo tradicional?
 a) En el SCRUM no hay equipos diferentes especializados
 b) En el SCRUM las tareas tienen más importancia
 c) En el SCRUM no se espera tener requisitos detallados
-d) En el SCRUM se solapan las fases de desarrollo
+d) En el SCRUM se solapan las fases de desarrollo    
 Respuesta: d) En el SCRUM se solapan las fases de desarrollo
 
 # 3. ¿Cuáles son las características del campo SCRUM?
