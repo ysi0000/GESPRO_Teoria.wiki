@@ -1,1 +1,0 @@
-![](https://github.com/ysi0000/GESPRO_Teoria/blob/master/Mapa%20Conceptual%20Nuevo%20Escenario.jpg)
