@@ -13,4 +13,6 @@ d) En el SCRUM se solapan las fases de desarrollo
 Respuesta: d) En el SCRUM se solapan las fases de desarrollo
 
 # 3. ¿Cuáles son las características del campo SCRUM?
-Respuesta: Incertidumbre circunstancial al entorno y la cultura de la organización, Equipos auto-organizados, Control sutil, Difusión y transferencia del conocimiento
+Respuesta: Incertidumbre circunstancial al entorno y la cultura de la organización, Equipos auto-organizados, Control sutil, Difusión y transferencia del conocimiento     
+
+![](https://github.com/ysi0000/GESPRO_Teoria/blob/master/Mapa%20Conceptual%20Nuevo%20Escenario.jpg)
