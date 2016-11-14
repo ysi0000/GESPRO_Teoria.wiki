@@ -32,3 +32,6 @@
  d) Pila incremental
 
  Solución: b)
+
+
+![](https://github.com/ysi0000/GESPRO_Teoria/blob/master/New-Mind-Map.jpg?raw=true)
